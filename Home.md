@@ -3,7 +3,7 @@
 
 ## 📌 项目概述
 
-✨ Kubernetes-MCP 是一个基于 Model Capable Protocol (MCP) 的 Kubernetes 集群管理工具，使用 Go 语言开发，通过实现 MCP 协议，允许大语言模型等 AI 客户端直接执行 Kubernetes 相关操作。项目提供标准化接口，支持对各种 Kubernetes 资源的全面管理功能。
+✨ Kubernetes-MCP 是一个基于 Model Context Protocol (MCP) 的 Kubernetes 集群管理工具，使用 Go 语言开发，通过实现 MCP 协议，允许大语言模型等 AI 客户端直接执行 Kubernetes 相关操作。项目提供标准化接口，支持对各种 Kubernetes 资源的全面管理功能。
 
 ## 🏗️ 系统架构
 
